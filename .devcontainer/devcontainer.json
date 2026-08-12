@@ -4,5 +4,6 @@
   "containerEnv": {
     "AGENT_BROWSER_EXECUTABLE_PATH": "/usr/bin/chromium"
   },
-  "postCreateCommand": "bash .devcontainer/setup.sh"
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "forwardPorts": [4911]
 }
